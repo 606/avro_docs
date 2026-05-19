@@ -8,8 +8,8 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
-      "Discord Community": "https://discord.gg/cRFFHYye7t",
+      GitHub: "https://github.com/606/avro_docs",
+      "Powered by Quartz": "https://quartz.jzhao.xyz",
     },
   }),
 }
@@ -38,6 +38,7 @@ export const defaultContentPageLayout: PageLayout = {
         { Component: Component.ReaderMode() },
       ],
     }),
+    Component.ThemePicker(),
     Component.Explorer(),
   ],
   right: [
@@ -60,8 +61,10 @@ export const defaultListPageLayout: PageLayout = {
           grow: true,
         },
         { Component: Component.Darkmode() },
+        { Component: Component.ReaderMode() },
       ],
     }),
+    Component.ThemePicker(),
     Component.Explorer(),
   ],
   right: [],

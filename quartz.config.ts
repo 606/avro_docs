@@ -12,9 +12,7 @@ const config: QuartzConfig = {
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
-    analytics: {
-      provider: "plausible",
-    },
+    analytics: null,
     locale: "en-US",
     baseUrl: "kb.dev.avro.cc",
     ignorePatterns: ["private", "templates", ".obsidian"],
@@ -23,32 +21,34 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Schibsted Grotesk",
-        body: "Source Sans Pro",
-        code: "IBM Plex Mono",
+        header: "Inter",
+        body: "Inter",
+        code: "JetBrains Mono",
       },
       colors: {
+        // shadcn/ui "zinc" — light
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#284b63",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#fff23688",
+          light: "#ffffff", // background
+          lightgray: "#e4e4e7", // border (zinc-200)
+          gray: "#71717a", // muted-foreground (zinc-500)
+          darkgray: "#3f3f46", // body text (zinc-700)
+          dark: "#09090b", // foreground (zinc-950)
+          secondary: "#18181b", // primary / links (zinc-900)
+          tertiary: "#52525b", // link hover (zinc-600)
+          highlight: "rgba(244, 244, 245, 0.7)", // muted (zinc-100)
+          textHighlight: "#fde68a88",
         },
+        // shadcn/ui "zinc" — dark
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#b3aa0288",
+          light: "#09090b", // background (zinc-950)
+          lightgray: "#27272a", // border (zinc-800)
+          gray: "#a1a1aa", // muted-foreground (zinc-400)
+          darkgray: "#d4d4d8", // body text (zinc-300)
+          dark: "#fafafa", // foreground (zinc-50)
+          secondary: "#fafafa", // primary / links (zinc-50)
+          tertiary: "#a1a1aa", // link hover (zinc-400)
+          highlight: "rgba(39, 39, 42, 0.6)", // muted (zinc-800)
+          textHighlight: "#b3aa0255",
         },
       },
     },
